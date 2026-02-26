@@ -1,0 +1,29 @@
+{
+  "skills": {
+    "aria": {
+      "targets": ["openclaw", "claude-code", "codex"],
+      "core": true,
+      "description": "Personal assistant tools (calendar, email, tasks, habits, weather, home automation)"
+    },
+    "weather": {
+      "targets": ["openclaw", "claude-code"],
+      "core": true,
+      "description": "Weather forecasts and alerts via wttr.in or Open-Meteo"
+    },
+    "github": {
+      "targets": ["openclaw", "claude-code", "codex"],
+      "core": true,
+      "description": "GitHub operations via gh CLI"
+    },
+    "obsidian-knowledge": {
+      "targets": ["openclaw", "claude-code"],
+      "core": true,
+      "description": "Obsidian vault search, retrieval, and note management"
+    }
+  },
+  "agents": {
+    "openclaw": { "path": "~/.openclaw/skills/" },
+    "claude-code": { "path": "~/.claude/skills/" },
+    "codex": { "path": "~/.codex/skills/" }
+  }
+}
